@@ -1,0 +1,29 @@
+{
+  "name": "Mushroom 11 Simplified Chinese Localization",
+  "version": "1.0.0",
+  "base_game": "Mushroom 11 v1.07 B4 (Steam, Unity 4.6.9f1)",
+  "project": "非官方社区汉化",
+  "default_language": "zh-CN",
+  "files": [
+    {
+      "path": "Mushroom_11_Data/Managed/Assembly-CSharp.dll",
+      "size": 872448,
+      "sha256": "1a2f3ca4d6f3277a0038c6cf998809d11a72f6a5924d96f7870a1accbbd514e6"
+    },
+    {
+      "path": "Mushroom_11_Data/resources.assets",
+      "size": 2506944,
+      "sha256": "bfc0775ab593848383635d9636dd59b783ac8ea3d914798bafcd3c46936552e1"
+    },
+    {
+      "path": "Mushroom_11_Data/sharedassets0.assets",
+      "size": 4340312,
+      "sha256": "b75a4c69d60d1826b40e6ad5062bcff727b0dd37ee42836a10b0d92db6b855d4"
+    },
+    {
+      "path": "Mushroom_11_Data/sharedassets2.assets",
+      "size": 74856416,
+      "sha256": "aa3fdece4f5a17c39ee985b9f496d272c0f7e3982d7070ee9631b72d3f53f828"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Needed only to rebuild or verify the localization. Players installing the
+# release ZIP need none of these packages.
+UnityPy==1.26.3
+Pillow>=10
+numpy>=1.26
+scipy>=1.11
+fonttools>=4.50
+dnfile==0.18.0
+dncil>=1.0.2

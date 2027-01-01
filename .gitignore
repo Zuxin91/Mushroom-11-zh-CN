@@ -1,0 +1,23 @@
+# Original game files: never commit a complete copy of the base game.
+# These anchored patterns do not hide the patch payload under 直接复制到游戏目录/.
+/Mushroom_11.exe
+/steam_api.dll
+/Mushroom_11_Data/
+
+# Local installer backups and state inside a game directory.
+/.m11-zh/
+
+# Build inputs, working caches and generated release archives.
+/.build/
+/.work/
+/dist/
+
+# Python / editor junk.
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.vs/
+.vscode/
+*.swp
+*.tmp
